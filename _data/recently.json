@@ -16,16 +16,16 @@
     "books": [],
     "concerts": [
         {
+            "artists": "Red Baraat",
+            "venue": "Barb\u00e8s"
+        },
+        {
             "artists": "Dogs in a Pile",
             "venue": "Irving Plaza"
         },
         {
             "artists": "BIGYUKI and Jharis Yokley",
             "venue": "Lun\u00e0tico"
-        },
-        {
-            "artists": "Angine de Poitrine",
-            "venue": "Brooklyn Steel"
         }
     ]
 }
