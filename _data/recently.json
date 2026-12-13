@@ -16,16 +16,16 @@
     "books": [],
     "concerts": [
         {
-            "artists": "Red Baraat",
-            "venue": "Barb\u00e8s"
+            "artists": "Goose",
+            "venue": "Boardwalk Hall"
         },
         {
             "artists": "Dogs in a Pile",
-            "venue": "Irving Plaza"
+            "venue": "Sound Waves at Hard Rock"
         },
         {
-            "artists": "BIGYUKI and Jharis Yokley",
-            "venue": "Lun\u00e0tico"
+            "artists": "Red Baraat",
+            "venue": "Barb\u00e8s"
         }
     ]
 }
